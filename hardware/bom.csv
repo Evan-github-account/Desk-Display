@@ -1,0 +1,33 @@
+﻿Qty,References,Value,Footprint,Part / MPN
+2,C1 C3,10uF,C_0805_2012Metric,0805 10uF X5R/X7R >=10V
+1,C2,22uF,C_0805_2012Metric,0805 22uF X5R/X7R >=10V
+5,C10 C4 C6 C8 C9,100nF,C_0603_1608Metric,0603 100nF X5R/X7R >=10V
+2,C5 C7,1uF,C_0603_1608Metric,0603 1uF X5R/X7R >=10V
+1,D1,BLUE,LED_0603_1608Metric,0603 LED blue
+1,F1,750mA,Fuse_1206_3216Metric,1206 PTC 0.75A hold 6V (e.g. BSMD1206-075-6V)
+1,J1,USB-C,USB_C_Receptacle_HRO_TYPE-C-31-M-12,HRO TYPE-C-31-M-12 (LCSC C165948)
+1,J2,Qwiic,JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal,JST SM04B-SRSS-TB
+1,J3,TFT FPC 50p,Hirose_FH12-50S-0.5SH_1x50-1MP_P0.50mm_Horizontal,Hirose FH12A-50S-0.5SH(55) TOP contact (same land pattern as FH12)
+1,L1,2.2uH,L_1008_2520Metric,2520 2.2uH >=1.5A (e.g. Murata DFE252012F-2R2M)
+1,Q1,AO3400A,SOT-23,AOS AO3400A N-MOSFET
+1,Q2,TEMT6200FX01,LED_0805_2012Metric,Vishay TEMT6200FX01 ambient-light phototransistor 0805 (pad 1 = collector)
+2,R1 R2,5.1k,R_0603_1608Metric,0603 5.1k 1%
+1,R13,1k,R_0603_1608Metric,0603 1k 1%
+2,R14 R16,100k,R_0603_1608Metric,0603 100k 1%
+1,R15,22.1k,R_0603_1608Metric,0603 22.1k 1%
+2,R12 R3,10k,R_0603_1608Metric,0603 10k 1%
+2,R5 R6,4.7k,R_0603_1608Metric,0603 4.7k 1%
+4,R10 R11 R8 R9,82R,R_0603_1608Metric,0603 82R 1%
+1,SW1,RESET,SW_Push_1P1T_XKB_TS-1187A,XKB TS-1187A-B-A-B (5.1x5.1x1.5 mm)
+1,SW2,BOOT,SW_Push_1P1T_XKB_TS-1187A,XKB TS-1187A-B-A-B (5.1x5.1x1.5 mm)
+1,U1,ESP32-S3-WROOM-1U-N16R8,ESP32-S3-WROOM-1U,"Espressif ESP32-S3-WROOM-1U-N16R8 + 2.4 GHz FPC antenna (IPEX/u.FL, ~80 mm cable)"
+1,U2,USBLC6-2SC6,SOT-23-6,ST USBLC6-2SC6
+1,U3,TLV62569DBV,SOT-23-5,TI TLV62569DBVR (2 A sync buck)
+1,U4,SHT31-DIS,Sensirion_DFN-8-1EP_2.5x2.5mm_P0.5mm_EP1.1x1.7mm,Sensirion SHT31-DIS-B2.5KS
+1,U5,XPT2046,QFN-16-1EP_4x4mm_P0.65mm_EP2.1x2.1mm,XPTEK XPT2046 QFN-16 (or TI TSC2046IRGVR)
+1,-,2.8in TFT panel,-,"Multi-Inno MI0283QT-11 / Adafruit 1774 (ILI9341 + resistive touch, 50p FPC)"
+1,-,Wi-Fi antenna,-,"2.4 GHz adhesive FPC antenna, IPEX/u.FL MHF1, ~80 mm cable"
+1,-,Foam tape,-,"0.5 mm double-sided foam, panel <-> PCB"
+4,-,M2x6 screw,-,M2 x 6 pan head
+4,-,M2 insert,-,"M2 x 3 heat-set insert, OD 3.5"
+1,-,Hinge pin,-,"1.75 mm PLA filament, ~60 mm"

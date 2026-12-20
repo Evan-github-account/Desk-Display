@@ -1,0 +1,13 @@
+# PlatformIO build output and downloaded libraries
+firmware/.pio/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# KiCad local files
+*-backups/
+*.lck
+fp-info-cache
+_autosave-*
